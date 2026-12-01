@@ -9,6 +9,20 @@ function darkmode() {
   }
 };
 
+var motionenabled = true;
+
+function motioncover() {
+  var cover = document.getElementById("motion_cover")
+  
+  if (motionenabled) {
+    cover.src = "/assets/music/artist/cuteesim/sometimesitsokay.webp"
+  } else {
+    cover.src = "/assets/music/artist/cuteesim/motioncover/sometimesitsokay_motion.webp"
+  }
+
+  motionenabled = !motionenabled;
+};
+
 function dyslexiaFont() {
   var element = document.body
   element.classList.toggle("dyslexiaFont");

@@ -15,9 +15,9 @@ function motioncover() {
   var cover = document.getElementById("motion_cover")
   
   if (motionenabled) {
-    cover.src = "/assets/music/artist/cuteesim/sometimesitsokay.webp"
+    cover.src = "../../../../../../assets/music/artist/cuteesim/sometimesitsokay.webp"
   } else {
-    cover.src = "/assets/music/artist/cuteesim/motioncover/sometimesitsokay_motion.webp"
+    cover.src = "../../../../../../assets/music/artist/cuteesim/motioncover/sometimesitsokay_motion.webp"
   }
 
   motionenabled = !motionenabled;

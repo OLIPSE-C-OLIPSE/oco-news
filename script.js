@@ -34,80 +34,6 @@ function dyslexiaFont() {
   }
 };
 
-const today = new Date();
-const month = today.getMonth()
-const day = today.getDate()
-const image = {
-  "christmas": "/oco-news/assets/special/OCO_Christmas.png",
-  "halloween": "/oco-news/assets/special/OCO_Halloween.png",
-  "peace": "/oco-news/assets/special/OCO_Peace.png",
-  "birthday": "/oco-news/assets/special/OCO_Birthday.png",
-  "belgium": "/oco-news/assets/special/OCO_Belgium.png",
-  "belgiumGP": "/oco-news/assets/special/OCO_BelgiumGP.webp"
-}
-
-/* Months in JS are zero-index */
-/*
-    JAN = 0 
-    FEB = 1
-    MAR = 2
-    APR = 3
-    MAY = 4
-    JUN = 5
-    JUL = 6
-    AUG = 7
-    SEP = 8
-    OCT = 9
-    NOV = 10
-    DEC = 11
-*/
-
-const ocoDoodles = [
-  {
-    month: 11,
-    day: 25,
-    image: 'christmas'
-  },
-  {
-    month: 9,
-    day: 31,
-    image: 'halloween'
-  },
-  {
-    month: 10,
-    day: 11,
-    image: 'peace'
-  },
-  {
-    month: 3,
-    day: 23,
-    image: 'birthday'
-  },
-  {
-    month: 6,
-    day: 21,
-    image: 'belgium'
-  },
-  {
-    month: 6,
-    day: 25,
-    image: 'belgiumGP'
-  }
-];
-
-console.log("Current month:",today.getMonth())
-console.log("Current day:",today.getDate())
-
-const specialLogo = ocoDoodles.find(
-  doodle => doodle.month === month && doodle.day === day
-);
-const logo = document.querySelector(".logo")
-
-
-if (specialLogo) {
-  logo.src = image[specialLogo.image];
-}
-
 window.onload = function () {
   const savedTheme = localStorage.getItem("theme")
   const currentFont = localStorage.getItem("font")
@@ -154,4 +80,4 @@ console.log(`                                                                   
                            .~JP#&@@&&###BBBBB###&&&@&#G5B@@#BP5YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY5PG&@@@##BBBB####&&@@&BP?~.                           
                                .:~7J5PGBB###BBGG5Y?!^.   :7YB&@&#BGP55YYYYYYYYYYYYYYYYYYY55PGB#&@&B5YPGBB####BBGP5J7~:                                
                                           .                  .^7YPB#&&&&&##BBBBBBBBB##&&&&&&BPY7~:        ..                                          
-                                                                   .:^!7?JY55PPPPP55YJ?7!~:.`)
+                                                                   .:^!7?JY55PPPPP55YJ?7!~:.`);

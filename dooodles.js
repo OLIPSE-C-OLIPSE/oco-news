@@ -73,6 +73,10 @@ const ocoDoodles = [
     day: 25,
     Dooodleimage: 'belgiumGP'
   },
+  {
+    date: newYears.date,
+    Dooodleimage: '2027newYear'
+  }
 ];
 
 console.log("Current month:",month)

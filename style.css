@@ -346,3 +346,19 @@ body.dyslexiaFont {
     width: 10%;
     height: 10%
 }
+
+/* OCO Dooodles */
+
+.ocoDooodles_container {
+    margin-left: 20%;
+    margin-left: 20%;
+}
+
+.ocoDooodles_table th {
+    border: 4px solid black;
+}
+
+.ocoDooodles_img img {
+    width: 128px;
+}
+

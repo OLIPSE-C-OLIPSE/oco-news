@@ -5,7 +5,7 @@ const Dooodleimage = {
   "birthday": "/oco-news/assets/special/OCO_Birthday.png",
   "belgium": "/oco-news/assets/special/OCO_Belgium.png",
   "belgiumGP": "/oco-news/assets/special/OCO_BelgiumGP.webp",
-  "2027newYear": "/assets/special/OCO_2027.webp"
+  "2027newYear": "/oco-news/assets/special/OCO_2027.webp"
 };
 
 const today = new Date();

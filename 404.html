@@ -1,19 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
 <head>
-    <title>OCO News - 404</title>
-    <link rel="stylesheet" href="/oco-news/style.css">
-    <!--Favicons. SVG is for websites that support it, PNG is a backup.-->
-    <link rel="icon" href="/oco-news/assets/favicon.svg" type="image/svg+xml">
-    <link rel="icon" href="/oco-news/assets/favicon-PNGBACK.png" type="image/png">
-    <script src="/oco-news/script.js" defer></script>
-    <script type="module" src="/oco-news/dooodles.js" defer></script>
-</head>
+    <title>OCO - Site news</title>
+    <link href="style.css" rel="stylesheet" />
+    
+    <!-- Favicons -->
+    <link rel="icon" href="assets/favicons/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/favicon-180x180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="assets/favicons/favicon-192x192.png">
+    <link rel="icon" type="image/png" sizes="512x512" href="assets/favicons/favicon-512x512.png">
 
+    <script src="script.js"></script>
+    <script type="module" src="dooodles.js"></script>
+</head>
 <body>
-    <img alt="Olipse C Olipse logo." src="/oco-news/assets/oco.png" class="logo">
-    <img alt="Baemax with a magnifying glass and a confused look, looking for something." src="/oco-news/assets/baemax/Baemax-Searching.png" width="15%" style="margin: auto; display: block; border-radius: 100%; background-color: #58630D; border: black 3px solid;">
-    <h1 class="errorcode" style="margin-top: 0px;">404</h1>
-    <p style="text-align: center; margin-top: -50px;">That's awkward...</p>
-    <p style="text-align: center;">Maybe go back <a href="/oco-news/EN/index.html">home</a>?</p>
+    <div class="topbar-wrapper">
+        <div class="topbar-container">
+            <img class="logo" src="assets/logos/oco.png">
+            <a class="topbar-link" href="EN/"><p>Home</p></a>
+            <a class="topbar-link" href="EN/music/"><p>Music</p></a>
+            <a class="topbar-link" href="EN/blog/"><p>Blog</p></a>
+            <a class="topbar-link" href="EN/sitenews/"><p>Site news</p></a>
+        </div>
+    </div>
+    <img class="baemax-404" src="assets/baemax/Baemax-Searching.png">
+    <p style="text-align: center; font-family: Jost; font-weight: bolder; font-size: 4rem; margin: 0;">404</p>
 </body>
